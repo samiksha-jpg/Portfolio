@@ -244,6 +244,10 @@ app.post('/api/contact', contactRateLimiter, async (req, res) => {
 // Serve static portfolio files from project root
 app.use(express.static(path.join(__dirname, '..')));
 
+app.get('/', (req, res) => {
+  res.sendFile(path.join(__dirname, '..', 'index.html'));
+});
+
 app.use((err, req, res, next) => {
   if (err && err.message && err.message.includes('CORS')) {
     return res.status(403).json({
