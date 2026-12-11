@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Faculty Portfolio">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#071428"/>
+      <stop offset="55%" stop-color="#0F264A"/>
+      <stop offset="100%" stop-color="#1E3A8A"/>
+    </linearGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="rgba(255,255,255,0.1)"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect width="800" height="500" fill="url(#dots)"/>
+  
+        <rect x="120" y="82" width="560" height="292" rx="18" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.22)" stroke-width="2"/>
+        <circle cx="156" cy="112" r="6" fill="#93C5FD"/><circle cx="176" cy="112" r="6" fill="#60A5FA"/><circle cx="196" cy="112" r="6" fill="#3B82F6"/>
+        <line x1="120" y1="136" x2="680" y2="136" stroke="rgba(255,255,255,0.16)"/>
+        <rect x="154" y="168" width="220" height="170" rx="12" fill="rgba(37,99,235,0.28)" stroke="rgba(147,197,253,0.4)"/>
+        <path d="M224 235l-24 20 24 20M304 235l24 20-24 20M274 225l-20 60" stroke="#E0F2FE" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="404" y="176" width="236" height="20" rx="6" fill="rgba(255,255,255,0.85)"/>
+        <rect x="404" y="212" width="196" height="12" rx="6" fill="rgba(255,255,255,0.4)"/>
+        <rect x="404" y="238" width="170" height="12" rx="6" fill="rgba(255,255,255,0.3)"/>
+        <rect x="404" y="282" width="136" height="36" rx="8" fill="#3B82F6"/>
+  <rect x="44" y="34" width="220" height="30" rx="15" fill="rgba(255,255,255,0.12)" stroke="rgba(255,255,255,0.22)"/>
+  <text x="154" y="54" text-anchor="middle" fill="#DBEAFE" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">PROJECT SCREENSHOT</text>
+  <text x="400" y="432" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700">Faculty Portfolio</text>
+  <text x="400" y="464" text-anchor="middle" fill="#93C5FD" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600">DYPCOEI Incubation Centre (Placeholder)</text>
+</svg>

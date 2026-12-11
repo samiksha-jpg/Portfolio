@@ -1,0 +1,20 @@
+# Environment Variables
+.env
+backend/.env
+*.env.local
+
+# Dependencies
+node_modules/
+backend/node_modules/
+
+# OS & Editor Files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+.vscode/
+
+# Temporary & Log Files
+*.log
+*.tmp
+temp/
